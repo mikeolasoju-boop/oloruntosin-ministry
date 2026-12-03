@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow"><!-- remove at launch -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oloruntosin Ministry Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE occasion: a ministry's front door, warm, dignified and honest about being a plan
+   IDEA the community itself seen from the air: the rooftops that spell the message
+   PICTURE an aerial concept drawing of Message Court, ring road, lake, pitches and airstrip
+   COLOUR ministry blue ground bands, fire red accent, dove white; green only for land
+   TYPE Sora display + Inter text
+   LAYOUT laptop: title and doors left, aerial picture right in a blue band; phone: title, picture, doors */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1620);--ink:light-dark(#13233a,#e9eef5);--soft:light-dark(#4a5a70,#a9b8ca);--blue:#0b4f8f;--deep:light-dark(#0b4f8f,#0a3560);--fire:#d63f24;--panel:light-dark(#f1f5fa,#15212e);--line:light-dark(#d5dde8,#26364a);--land:light-dark(#9fbf73,#55703c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Arial,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.proto{background:var(--fire);color:#fff;font-size:13px;text-align:center;padding:6px 16px}
+header.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px Sora,sans-serif}
+.brand svg{width:34px;height:34px}
+.links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.links a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 10px;border-radius:8px}
+.links a:hover{background:var(--panel)}
+.links a[aria-current=page]{background:var(--blue);color:#fff}
+.links a.give{border:2px solid var(--fire);color:var(--fire)}
+.links a.give[aria-current=page]{background:var(--fire);color:#fff}
+.hero{background:var(--deep);color:#fff}
+.heroin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:clamp(24px,4vw,56px);align-items:start}
+.heroin>.hart{grid-column:2;grid-row:1/3;align-self:center}
+.heroin>.doors{grid-column:1;grid-row:2}
+.hero p.lead{color:#d7e5f5;font-size:18px;margin-top:16px;max-width:36em}
+.verse{margin-top:18px;font-size:15px;color:#b9d0ea}
+.art{position:relative;border-radius:14px;overflow:hidden;background:#7fa45a;aspect-ratio:6/4.4}
+.art svg{width:100%;height:100%;display:block}
+.cap{position:absolute;left:10px;bottom:10px;background:rgba(10,30,50,.82);color:#fff;font-size:13px;padding:4px 9px;border-radius:6px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px;margin-top:26px}
+.door{display:block;text-align:left;font:600 15px Inter,sans-serif;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:12px 14px;cursor:pointer;min-height:44px}
+.door:hover,.door:focus-visible{background:#fff;color:var(--blue);outline:none}
+.door small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:clamp(20px,3vw,40px)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{color:var(--soft);margin-top:6px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);margin-bottom:6px}
+:root[data-theme=dark] .tag{color:#8fc0f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag{color:#8fc0f0}}
+.muted{color:var(--soft)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sec-h p{max-width:40em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--blue);background:var(--blue);color:#fff}
+.btn.alt{background:transparent;color:inherit}
+.btn.red{background:var(--fire);border-color:var(--fire)}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.phase{border-top:6px solid var(--blue);background:var(--panel);border-radius:0 0 12px 12px;padding:16px}
+.phase:nth-child(2){border-color:#3f8f3a}.phase:nth-child(3){border-color:var(--fire)}
+.phase b{display:block;font-size:13px;color:var(--soft)}
+.phase ul{margin:8px 0 0;padding-left:18px;color:var(--soft)}
+.split{background:var(--panel);border-block:1px solid var(--line)}
+.notice{border-left:0;background:light-dark(#fff4ef,#2a1712);border:1px solid light-dark(#f3c4b6,#5a2a1f);border-radius:10px;padding:12px 14px;font-size:15px}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14em),1fr));gap:14px}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.err{color:var(--fire);font-size:14px;min-height:1em}
+.paths{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.paths button{font:600 14px Inter,sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.paths button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.thanks{background:light-dark(#eaf6ea,#14261a);border:1px solid light-dark(#b7dcb5,#2d5a33);border-radius:12px;padding:20px}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:10px}
+.place{padding:12px 14px;border:1px solid var(--line);border-radius:10px}
+.place b{display:block}.place span{font-size:14px;color:var(--soft)}
+footer{background:#0a2340;color:#c9d6e6}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:24px}
+footer a{color:#fff}
+footer .line{grid-column:1/-1;border-top:1px solid #23415f;padding-top:14px;font-size:14px}
+[data-page]{display:none}[data-page].on{display:block}
+@media(max-width:900px){.heroin{grid-template-columns:minmax(0,1fr)}.heroin>.hart,.heroin>.doors{grid-column:auto;grid-row:auto}.heroin>.hart{margin-top:22px}.phases{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.links{margin-left:0;width:100%}.links a{padding:6px 8px;font-size:14px}.hero p.lead{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.tiles rect{animation:pop .5s both;animation-delay:calc(var(--i)*40ms)}@keyframes pop{from{opacity:0}}}
+</style>
+</head>
+<body>
+<div class="proto">Prototype for review, not yet launched. Forms save to the ministry database: please use test details only.</div>
+<header class="nav">
+ <div class="navin">
+  <a class="brand" href="#home" aria-label="Oloruntosin Ministry home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0b4f8f"/><path d="M9 25c6-1 9-5 11-10 2 5 5 9 11 10-5 2-8 2-11 0-3 2-6 2-11 0z" fill="#fff"/><path d="M20 6c3 3 3 6 0 8-3-2-3-5 0-8z" fill="#e0452b"/><path d="M8 31c4-2 8 2 12 0s8 2 12 0" stroke="#8fc0f0" stroke-width="2" fill="none"/></svg>Oloruntosin Ministry</a>
+  <nav class="links" aria-label="Main">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#pillars">The 13 Pillars</a><a href="#community">The Community</a><a href="#join">Get Involved</a><a href="#ventures">Ventures</a><a href="#impact">News</a><a href="#contact">Contact</a><a href="#give" class="give">Give</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section data-page="home">
+ <div class="hero band"><div class="wrap heroin">
+  <div>
+   <h1>A community in Ogun State that shows the love of Jesus in practice</h1>
+   <p class="lead">Oloruntosin Ministry joins the Gospel to mentoring, marriage, skills, health, enterprise and family life. We start in June 2027 with people, online and in rented spaces, and build a campus as each phase is funded.</p>
+   <p class="verse">“To this end was I born … that I should bear witness unto the truth.” John 18:37</p>
+  </div>
+  <div class="art hart"><svg id="aerial" viewBox="0 0 600 440" role="img" aria-labelledby="aerT"><title id="aerT">Artist’s concept from the air: twenty-one rooftops spell Jesus Only Is Our Message, with a ring road, lake, sports grounds and airstrip around them</title></svg><span class="cap">Artist’s concept of the planned community. Not yet built.</span></div>
+  <div class="doors" id="doors"></div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="sec-h"><h2>Three phases over ten years</h2><p class="muted">People first, buildings only when funded. No loans for buildings.</p></div>
+  <div class="phases">
+   <div class="phase"><b>Phase 1 · June 2027 to 2029</b><h3>People before buildings</h3><ul><li>Seven pillars run online and from rented space</li><li>Mentoring, marriage course, media, literature</li><li>Build a partner base; buy the first 20 acres</li></ul></div>
+   <div class="phase"><b>Phase 2 · 2029 to 2033</b><h3>The first campus</h3><ul><li>Worship hall and Message Court</li><li>Clinic, skills institute, demonstration farm</li><li>First sports grounds, helipad, bus terminal</li></ul></div>
+   <div class="phase"><b>Phase 3 · 2033 onward</b><h3>The full community</h3><ul><li>Specialist health and senior living</li><li>Goshen Estate, sports, family parks, lake</li><li>Airstrip and rail halt where approved</li></ul></div>
+  </div>
+ </div></div>
+ <div class="band split"><div class="wrap two">
+  <div><span class="tag">The ministry</span><h2>Give, serve or join a programme</h2><p class="muted" style="margin-top:10px">The ministry is a non-profit trust. Gifts fund programmes and buildings, and accounts are audited and published every year.</p><p style="margin-top:16px"><a class="btn" href="#join">Get involved</a> <a class="btn alt" href="#give">Give</a></p></div>
+  <div><span class="tag">Ventures</span><h2>Do business with the ministry’s companies</h2><p class="muted" style="margin-top:10px">Housing, sports and media companies owned by the trust, kept separate so business risk never touches the ministry. Their profits flow back to it.</p><p style="margin-top:16px"><a class="btn alt" href="#ventures">See Ventures</a></p></div>
+ </div></div>
+</section>
+
+<section data-page="about" class="band"><div class="wrap">
+ <h1>Born to bear witness to the truth</h1>
+ <div class="two" style="margin-top:24px">
+  <div style="display:grid;gap:16px">
+   <p>Oloruntosin Ministry is a calling to show the love of Jesus in practical ways: guiding young people, strengthening marriages, training workers, caring for the sick and the poor, and building enterprises that serve the community and fund the work.</p>
+   <div class="card"><span class="tag">Vision</span><p>To enlarge the Gospel financially, youthfully and maritally.</p></div>
+   <div class="card"><span class="tag">Mission</span><p>Daily outreach by contact without contamination, and separation without isolation.</p></div>
+   <div class="card"><span class="tag">Core values</span><p>Truth, love made practical, holiness, excellence, stewardship and transparency.</p></div>
+  </div>
+  <div style="display:grid;gap:16px;align-content:start">
+   <div class="card"><span class="tag">Our symbol</span><p>A dove, the Bible, fire and many waters. Our leadership is entrusted to the Stewards: wise men, faithful women and visionary youth.</p></div>
+   <div class="card"><span class="tag">Founder</span><h3>Michael Tosin Olasoju</h3><p>Michael gave his life to Christ as a youth at Deeper Life Bible Church, Lagos. After a season of drifting at university, hardship brought him back to prayer. He was then formed in years of wholehearted service at Full Redemption Holiness Church of God under Pastor M.O. Adu, where he received the charge “You will enlarge the Gospel.” He now lives in the United States.</p><p style="margin-top:12px"><a class="btn alt" href="#founder">Read Michael’s story</a></p></div>
+   <div class="card"><span class="tag">Governance</span><p>A registered non-profit trust with a board of trustees and an on-site coordinator in Ogun State. Revenue companies are separate and owned by the trust. Six months of running costs are held in reserve, and accounts are audited and published every year.</p></div>
+   <p class="muted" style="font-size:14px">Registration with the Corporate Affairs Commission as incorporated trustees is planned before launch.</p>
+  </div>
+ </div>
+</div></section>
+
+<section data-page="founder" class="band"><div class="wrap" style="max-width:760px;display:grid;gap:16px">
+ <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+  <figure style="margin:0;width:200px;flex:none">
+   <img src="founder.jpg" alt="Michael Tosin Olasoju, founder of Oloruntosin Ministry" style="width:200px;height:250px;object-fit:cover;border-radius:14px;display:block;background:#eef1f6" onerror="this.replaceWith(Object.assign(document.createElement('div'),{textContent:'Photo to come',style:'width:200px;height:250px;border-radius:14px;background:#eef1f6;display:grid;place-items:center;color:#6b7280;font-size:14px'}))">
+  </figure>
+  <div style="flex:1;min-width:260px;display:grid;gap:10px">
+   <h1>The Founder: A Life of Faith, Service and Purpose</h1>
+   <p class="muted">Michael Tosin Olasoju</p>
+   <p class="muted">“To this end was I born … that I should bear witness unto the truth.” John 18:37</p>
+  </div>
+ </div>
+ <h3>Roots</h3>
+ <p>Michael Tosin Olasoju was raised in a Christian home in Lagos: first at Christ Gospel Apostolic Church, Isolo, then, from the age of eight, at Deeper Life Bible Church. As a boy he answered altar call after altar call. He knew it was settled at Success Camp in 1998, under the message “A Praying Youth”. He poured out his heart to God and rose a different young man, set on serving God in holiness of heart and of life.</p>
+ <h3>Wandering</h3>
+ <p>University in Awka and his national service year brought a different pull. Wanting to escape what felt like a dull, strict life, he drifted to livelier assemblies and away from the convictions of his youth. That season, he says, gave him little and cost him much.</p>
+ <h3>The wilderness</h3>
+ <p>After service, two years passed with no job and every door closing. Hardship brought him back to his knees, in prayer meetings with Pastor Bola Lasisi of Restoration Tabernacle, Ikotun. There his eyes were opened. God began to speak to him in dreams and revelations, and spiritual gifts came alive in him.</p>
+ <h3>Formation</h3>
+ <p>He found his spiritual home at Full Redemption Holiness Church of God under Pastor M.O. Adu, a veteran of the faith who joins the Word with fiery prayer for deliverance. It gave him growth without worldliness or compromise. He gave himself without counting the cost to himself or his family, becoming all things to all men: youth leader, interpreter, Sunday school teacher, intercessor, soul-winner and church cleaner.</p>
+ <h3>The call</h3>
+ <p>In that place of service the word came, a direct and unfiltered rhema from the Holy Spirit: “You will enlarge the Gospel.” Further revelations followed over the years, and he pieced them together, layer by layer, into the 13 Pillars. When he told Pastor Adu, his father in the Lord answered that he would labour for the Gospel. Again and again, often on his birthday, the Lord has brought him back to John 18:37.</p>
+ <div class="card"><span class="tag">Shaping the vision</span><p><b>Revelation, Information, Transformation.</b> What God reveals must meet sound spiritual, social and professional knowledge, and the two applied together transform a person and the church (Obadiah 1:17).</p><p style="margin-top:10px"><b>Deliverance, Development, Dominion.</b> A person set free must grow in skill and character, then live in godly dominion within the bounds of Scripture.</p><p style="margin-top:10px">On these two models Michael pieced together the needs he had seen in people into the 13 Pillars. He is not imitating anyone; he is answering the call he was chosen for, to lead “according to the integrity of his heart” and “by the skilfulness of his hands” (Psalm 78:72).</p></div>
+ <h3>Today</h3>
+ <p>God also prepared him in the marketplace. He spent more than twelve years leading analytics and strategy in Nigeria’s telecoms, finance and energy companies, and is now completing a PhD in Business Analytics in the United States. He worships at Deeper Life Bible Church, New Haven, Connecticut. That experience serves the ministry’s stewardship: careful records, audited accounts and results published every year.</p>
+ <div class="card"><span class="tag">A word from Michael</span><p>This Gospel must be preached in every corner of the world, and you and I are the vessels God will use. If you have not yet surrendered your life to Christ, begin there, so that your service can be rewarded. Then join this movement to enlarge the King’s work. It is urgent.</p><p style="margin-top:14px"><a class="btn" href="#join">Get involved</a> <a class="btn alt" href="#about">Back to About</a></p></div>
+</div></section>
+
+<section data-page="pillars" class="band"><div class="wrap">
+ <div class="sec-h"><h1>The 13 Pillars</h1><p class="muted">Each pillar has a phase and a first result we can count. Tap “Join” to sign up for the pillar that fits you.</p></div>
+ <div class="grid3" id="armList"></div>
+</div></section>
+
+<section data-page="community"><div class="band"><div class="wrap">
+ <div class="sec-h"><h1>The community we plan to build</h1><p class="muted">Everything on this page is a concept. No land has been bought yet; names and layout are proposals.</p></div>
+ <div class="two">
+  <div class="art"><svg id="aerial2" viewBox="0 0 600 440" role="img" aria-label="Artist’s concept of the community from the air"></svg><span class="cap">Artist’s concept. Not yet built.</span></div>
+  <div style="display:grid;gap:14px;align-content:start">
+   <div class="card"><span class="tag">Message Court</span><p>Twenty-one matching buildings for youth, skills, library, media, clinic and offices. Their roofs spell “Jesus Only Is Our Message” to anyone flying over.</p></div>
+   <div class="card"><span class="tag">Four ways in</span><p>Ascension Helipad, then the Wings of Eagles Airstrip; Philip’s Chariot bus terminal; Damascus Road rail halt where approved; Peter’s Landing on Galilee Lake.</p></div>
+   <div class="card"><span class="tag">Gathering grounds</span><p>Eight small sports grounds, each with its own sport, that double as crusade sites and emergency assembly points.</p></div>
+   <p><a class="btn" href="https://claude.ai/artifact/AruSSYrKn4g5HRXDu2epEr">Explore the 3D master plan</a></p>
+  </div>
+ </div>
+</div></div>
+<div class="band split"><div class="wrap"><h2 style="margin-bottom:18px">Every place takes its name from Scripture</h2><div class="places" id="places"></div></div></div>
+</section>
+
+<section data-page="join" class="band"><div class="wrap two">
+ <div>
+  <h1>Get involved</h1>
+  <p class="muted" style="margin-top:10px">Choose the path that fits you. We reply to every sign-up within five working days.</p>
+  <div class="paths" id="paths" role="group" aria-label="Choose your path" style="margin-top:18px"></div>
+  <div class="card" id="pathInfo"></div>
+ </div>
+ <div id="joinBox"></div>
+</div></section>
+
+<section data-page="give" class="band"><div class="wrap two">
+ <div>
+  <h1>Partner with the ministry</h1>
+  <p class="muted" style="margin-top:10px">Two hundred partners giving $25 a month raise $60,000 a year, enough to run all of Phase 1.</p>
+  <div class="grid3" style="margin-top:20px">
+   <div class="card"><span class="tag">Give monthly</span><p>$25 or ₦25,000 a month funds mentoring, courses and outreach.</p></div>
+   <div class="card"><span class="tag">Name a building</span><p>Sponsor a Message Court letter roof, the worship hall or the clinic.</p></div>
+   <div class="card"><span class="tag">Fund a programme</span><p>Digital skills, youth jobs, literacy or health outreach, with results published.</p></div>
+  </div>
+  <p class="notice" style="margin-top:18px">We are not taking money yet. Until the trust is registered, this form records a pledge, and we will contact you when giving opens. Payments will run through Paystack or Flutterwave in naira and Stripe or PayPal abroad.</p>
+ </div>
+ <div id="giveBox"></div>
+</div></section>
+
+<section data-page="ventures"><div class="band"><div class="wrap">
+ <div class="sec-h"><h1>Ventures</h1><p class="muted">Companies owned by the trust. They sell real services at fair prices, and their profits flow back to the ministry.</p></div>
+ <p class="notice" style="margin-bottom:20px">These companies are planned, not yet registered, and nothing here is an offer of investment. Register interest and we will contact you when each one opens. Gifts to the ministry never buy a share in a company.</p>
+ <div class="grid3" id="ventList"></div>
+</div></div>
+<div class="band split"><div class="wrap two"><div><h2>Register interest</h2><p class="muted" style="margin-top:10px">Tell us what you would buy, rent, use or back.</p></div><div id="ventBox"></div></div></div>
+</section>
+
+<section data-page="impact" class="band"><div class="wrap two">
+ <div><h1>News and impact</h1><p class="muted" style="margin-top:10px">Each year we publish a report by pillar: people mentored, couples trained, trainees placed in work, outreach reached, and audited accounts. The first report follows our first full year, in 2028.</p></div>
+ <div style="display:grid;gap:12px">
+  <div class="card"><span class="tag">Coming</span><h3>Ministry launch, June 2027</h3><p>Weekly prayer and Bible study, the first marriage course and the Visionary Youth mentoring programme begin.</p></div>
+  <div class="card"><span class="tag">Coming</span><h3>First impact report, 2028</h3><p>Results for each Phase 1 pillar and our audited accounts.</p></div>
+ </div>
+</div></section>
+
+<section data-page="contact" class="band"><div class="wrap two">
+ <div>
+  <h1>Contact</h1>
+  <p class="muted" style="margin-top:10px">Questions, prayer requests and partnership conversations are all welcome.</p>
+  <div class="card" style="margin-top:18px"><span class="tag">Email</span><p><a href="mailto:mikeolasoju@gmail.com">mikeolasoju@gmail.com</a></p><span class="tag" style="margin-top:12px">Location</span><p>Ogun State, Nigeria. Address to follow once the base is set.</p></div>
+ </div>
+ <div id="contactBox"></div>
+</div></section>
+
+<section data-page="privacy" class="band"><div class="wrap" style="max-width:760px">
+ <h1>Privacy and your data</h1>
+ <div style="display:grid;gap:12px;margin-top:18px">
+  <p>Our forms ask for your name, email, country and, if you choose, your phone number, plus one or two questions about the path you pick.</p>
+  <p>We use them only to reply to you and to send updates on the programme you chose. We never sell or share them.</p>
+  <p>Your details go straight into the ministry’s secure database, which only our team can read. It is run by a cloud provider that may store it outside Nigeria, with the safeguards the law requires.</p>
+  <p>We keep them while you stay in touch and delete them within 30 days if you ask. We follow the Nigeria Data Protection Act 2023, and the data laws of the country you write from.</p>
+  <p class="muted">Draft wording. A Nigerian lawyer should review it before launch.</p>
+ </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+ <div><b style="font:700 18px Sora,sans-serif;color:#fff">Oloruntosin Ministry</b><p style="margin-top:8px">A faith-based community in Ogun State, Nigeria. John 18:37.</p></div>
+ <div><b style="color:#fff">The ministry</b><p><a href="#about">About</a> · <a href="#pillars">The 13 Pillars</a> · <a href="#community">The Community</a> · <a href="#join">Get Involved</a> · <a href="#give">Give</a></p></div>
+ <div><b style="color:#fff">More</b><p><a href="#ventures">Ventures</a> · <a href="#impact">News</a> · <a href="#contact">Contact</a> · <a href="#privacy">Privacy</a></p></div>
+ <p class="line">Gifts go to the ministry; investments go only to the ventures companies. Pictures of the community are artist’s concepts; nothing shown is built yet.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PILLARS=[
+ ['Supplication and Scripture',1,'A weekly prayer meeting and a Bible reading and study plan, in person and online.','leaders'],
+ ['Music and Drama',1,'Worship recordings, and local and classic drama, with a first short film by 2029.','volunteer'],
+ ['Visionary Youth',1,'Career guidance and mentoring for 50 students a year, plus campus visits.','youth'],
+ ['Dominion Destiny',1,'An online mentoring group of 12 church leaders and believers each year.','leaders'],
+ ['Holy Home',1,'A six-week marriage course twice a year and a singles forum.','couples'],
+ ['Light Literature',1,'One book or devotional a year and a teaching archive.','volunteer'],
+ ['Tech Time',1,'Website, social media and the member database; later, paid media and software services.','volunteer'],
+ ['Elect Innovation',2,'A digital-skills bootcamp for 100 trainees a year, with job placement.','work'],
+ ['Giving and Gathering',2,'Monthly outreach and a fund for school fees and emergencies.','partner'],
+ ['Health on Earth',2,'Quarterly medical outreaches, then a clinic and laboratory.','volunteer'],
+ ['All4All',2,'Library and literacy, a demonstration farm, and business, law and finance clinics.','work'],
+ ['Estate Expansion',3,'Staff housing, then serviced plots for sale or rent.','ventures'],
+ ['Exercise Export',3,'A youth football academy, then a sports agency and kit trade.','ventures']];
+const PATHS={
+ youth:{t:'Students and youth',d:'Ages 15 to 25. Join Visionary Youth for mentoring, career guidance and campus visits.',q:[['School or university','text'],['I would like','select',['Mentoring','Career guidance','A campus visit','All of these']]],cta:'Join Visionary Youth'},
+ couples:{t:'Singles and couples',d:'Holy Home runs a six-week marriage course twice a year, online and in person, and a singles forum.',q:[['I am','select',['Single','Engaged','Married']],['Course format','select',['Online','In person in Ogun State']]],cta:'Join the next course'},
+ work:{t:'Job seekers and entrepreneurs',d:'Elect Innovation and All4All offer skills training, start-up support and clinics. The bootcamp opens in Phase 2; join the waitlist now.',q:[['I am most interested in','select',['Digital skills','A trade','Starting a business','Agriculture']]],cta:'Join the waitlist'},
+ leaders:{t:'Church leaders and believers',d:'Dominion Destiny runs online mentoring groups, and Supplication and Scripture meets weekly for prayer and Bible study.',q:[['Church or ministry','text'],['Your role','text']],cta:'Join a mentoring group'},
+ volunteer:{t:'Volunteers and diaspora professionals',d:'Mentor, teach, write, treat or build, online from anywhere or on site in Ogun State.',q:[['Skills to offer','select',['Mentoring','Teaching','Medical or health','Tech or media','Writing','Other']],['I can help','select',['Online','On site','Both']]],cta:'Offer your skills'},
+ partner:{t:'Partners and donors',d:'Become a monthly partner, sponsor a building or fund a programme.',q:[['Way to give','select',['Monthly partner','Sponsor a building','Fund a programme']]],cta:'Pledge your support',go:'give'},
+ church:{t:'Churches and foundations',d:'Mission partnerships, short-term teams and grants for programmes with published results.',q:[['Organisation','text'],['Interested in','select',['Mission partnership','A grant','Sponsoring a building','Short-term team']]],cta:'Start a conversation'}};
+const DOORS=[['youth','I am a student','Mentoring and career guidance'],['couples','I am single or married','Marriage course and forum'],['work','I need skills or work','Training and start-up support'],['leaders','I lead in church','Mentoring groups'],['volunteer','I want to volunteer','Online or on site'],['partner','I want to give','Monthly or one-off'],['church','We are a church or foundation','Partnerships and grants'],['ventures','I am a customer or investor','Housing, sports, media']];
+const PLACES=[['Tabernacle of Truth','Worship auditorium','John 18:37'],['Message Court','21 lettered buildings','Hab 2:2'],['Timothy Centre','Youth centre','1 Tim 4:12'],['Bethesda Medical Centre','Hospital','John 5:2–9'],['Boaz Farms','Demonstration farm','Ruth 2:3'],['Goshen Estate','Housing','Gen 47:6'],['Galilee Lake','Lake and boats','Matt 14:29'],['Noah’s Ark Play Park','Children','Gen 6:14'],['Mizpah Field','Football ground','1 Sam 7:5–6'],['Pool of Gibeon','Swimming','2 Sam 2:13'],['Wings of Eagles Airstrip','Runway','Isa 40:31'],['Highway of Holiness','Main boulevard','Isa 35:8']];
+const VENT=[['Goshen Estates','Serviced plots, staff housing and rentals in Goshen Estate.','Phase 3'],['Exercise Export','Youth football academy, sports agency and sports-kit supply.','Phase 3'],['Media and Tech','Video, design, websites and database services for churches and businesses.','From Phase 1'],['Venues and family parks','Hall and amphitheatre hire, park entry and ride tickets.','Phase 2 onward']];
+const field=(name,type,opts,i)=>{const id='f'+i;return type==='select'?`<label for="${id}">${esc(name)}<select id="${id}" name="${esc(name)}">${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></label>`:`<label for="${id}">${esc(name)}<input id="${id}" name="${esc(name)}" type="text"></label>`;};
+const form=(key,extra,cta,msgBox)=>`<form class="card" data-form="${key}" novalidate>
+ <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="${key}-hp">Leave this empty<input id="${key}-hp" name="hp" tabindex="-1" autocomplete="off"></label></div>
+ <div class="row2"><label for="${key}-name">Full name<input id="${key}-name" name="name" autocomplete="name" required></label><label for="${key}-email">Email<input id="${key}-email" name="email" type="email" autocomplete="email" required></label></div>
+ <div class="row2"><label for="${key}-phone">Phone (optional)<input id="${key}-phone" name="phone" type="tel" autocomplete="tel"></label><label for="${key}-country">Country<select id="${key}-country" name="country"><option>Nigeria</option><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Other</option></select></label></div>
+ ${extra.map((q,i)=>field(q[0],q[1],q[2],key+i)).join('')}
+ ${msgBox?`<label for="${key}-msg">Message<textarea id="${key}-msg" name="message" rows="4"></textarea></label>`:''}
+ <label class="check" for="${key}-ok"><input id="${key}-ok" type="checkbox" required> I agree that Oloruntosin Ministry may contact me about this, as described in the <a href="#privacy">privacy notice</a>.</label>
+ <p class="err" role="alert"></p>
+ <button class="btn red" type="submit">${esc(cta)}</button></form>`;
+// Live site: put the Supabase project URL and its publishable (anon) key here. Left empty, the prototype sends nothing.
+const DB={url:'https://oefvbpnixqppgfjyqwvl.supabase.co',key:'sb_publishable_7FHJ12eqLNAWtxrAdPCqAg_NIOo3Atd'};
+const FORMS={join:'join',giveBox:'give',ventBox:'vent',contactBox:'contact'};
+const STD=['name','email','phone','country','message','hp'];
+const toRecord=(f,k)=>{const form=FORMS[k],v=n=>{const e=f.querySelector(`[name="${n}"]`);return e?e.value.trim():'';},answers={};
+ f.querySelectorAll('input,select,textarea').forEach(e=>{if(e.type==='checkbox'||!e.name||STD.includes(e.name))return;if(e.value.trim())answers[e.name]=e.value.trim();});
+ return {form,path:form==='join'?cur:null,name:v('name'),email:v('email'),phone:v('phone')||null,country:v('country')||null,answers,message:v('message')||null,consent:true,source_page:location.hash||'#home',hp:v('hp')};};
+async function send(rec){if(rec.hp)return 'skipped';if(!DB.url)return 'demo';
+ const r=await fetch(DB.url.replace(/\/$/,'')+'/rest/v1/signups',{method:'POST',headers:{'apikey':DB.key,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(rec)});
+ if(!r.ok)throw new Error('HTTP '+r.status);return 'sent';}
+const bind=box=>{const f=box.querySelector('form');f.addEventListener('submit',async e=>{e.preventDefault();const n=f.querySelector('[name=name]').value.trim(),m=f.querySelector('[name=email]').value.trim(),ok=f.querySelector('[type=checkbox]').checked;const er=f.querySelector('.err');
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)){er.textContent='Please give your name and a valid email.';return;}if(!ok){er.textContent='Please tick the consent box.';return;}
+ const btn=f.querySelector('button[type=submit]');btn.disabled=true;er.textContent='';
+ const rec=toRecord(f,box.dataset.k);let mode;
+ try{mode=await send(rec);}catch(x){if(x instanceof TypeError&&window.top!==window){mode='preview';}else{btn.disabled=false;er.textContent='Sorry, that did not go through. Please try again, or email us.';return;}}
+ const demo=mode==='preview'?`<p class="muted" style="margin-top:8px">Preview only: this viewer can't reach outside websites, so nothing was saved here. On the hosted site this form saves straight to the ministry database, where it is filed and given a follow-up task.</p>`:mode==='demo'?`<p class="muted" style="margin-top:8px">Prototype: nothing was sent or saved. On the live site this record goes straight into the ministry database, is filed in the right list automatically, and gets a follow-up task.</p><details style="margin-top:8px"><summary>See the record the database would receive</summary><pre style="white-space:pre-wrap;font-size:12px;background:#f4f6f9;padding:10px;border-radius:8px;max-height:240px;overflow:auto;margin-top:6px">${esc(JSON.stringify(Object.assign({},rec,{hp:undefined}),null,2))}</pre></details>`:'';
+ box.innerHTML=`<div class="thanks"><h3>Thank you, ${esc(n.split(' ')[0])}</h3><p style="margin-top:8px">We have your details, and someone from the team will reply to ${esc(m)} within five working days.</p>${demo}<p style="margin-top:14px"><button class="btn alt" type="button">Fill in another</button></p></div>`;box.querySelector('.thanks button').onclick=()=>render(box.dataset.k);});};
+const boxes={giveBox:['give',[['I would like to','select',['Give monthly','Give once','Sponsor a building','Fund a programme']],['Amount','text'],['Currency','select',['USD','NGN','CAD','GBP']]],'Record my pledge',false],ventBox:['vent',[['Interested in','select',['Plots or rentals','Football academy','Sports kit','Media and tech services','Venue or park hire']],['As a','select',['Customer','Buyer','Investor','Supplier']]],'Register interest',false],contactBox:['contact',[],'Send message',true]};
+function render(k){if(boxes[k]){const b=$('#'+k);b.dataset.k=k;const[key,ex,cta,msg]=boxes[k];b.innerHTML=form(key,ex,cta,msg);bind(b);return;}
+ const p=PATHS[cur];const b=$('#joinBox');b.dataset.k='join';b.innerHTML=form('join-'+cur,p.q,p.cta,false);bind(b);}
+let cur='youth';
+function setPath(k){cur=k;$('#paths').innerHTML=Object.entries(PATHS).map(([id,p])=>`<button type="button" data-p="${id}" aria-pressed="${id===k}">${esc(p.t)}</button>`).join('');
+ const p=PATHS[k];$('#pathInfo').innerHTML=`<h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>`;if(p.go){$('#joinBox').innerHTML=`<div class="card"><h3>Partners pledge on the Give page</h3><p style="margin-top:8px">Monthly gifts, building sponsorships and programme funding are all recorded there.</p><p style="margin-top:14px"><a class="btn red" href="#give">Go to Give</a></p></div>`;}else render('join');}
+$('#paths').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)setPath(b.dataset.p);});
+$('#doors').innerHTML=DOORS.map(d=>`<button class="door" type="button" data-d="${d[0]}">${esc(d[1])}<small>${esc(d[2])}</small></button>`).join('');
+$('#doors').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.dataset.d;if(k==='ventures'){location.hash='ventures';return;}if(k==='partner'){location.hash='give';return;}setPath(k);location.hash='join';});
+const ph=n=>n===1?'Phase 1 · from June 2027':n===2?'Phase 2 · from 2029':'Phase 3 · from 2033';
+$('#armList').innerHTML=PILLARS.map(a=>`<div class="card"><span class="tag">${ph(a[1])}</span><h3>${esc(a[0])}</h3><p>${esc(a[2])}</p><p style="margin-top:12px"><a class="btn alt" href="#${a[3]==='ventures'?'ventures':a[3]==='partner'?'give':'join'}" data-pillar="${a[3]}">${a[3]==='ventures'?'Register interest':a[3]==='partner'?'Support it':'Join'}</a></p></div>`).join('');
+$('#armList').addEventListener('click',e=>{const a=e.target.closest('[data-pillar]');if(a&&PATHS[a.dataset.pillar])setPath(a.dataset.pillar);});
+$('#places').innerHTML=PLACES.map(p=>`<div class="place"><b>${esc(p[0])}</b><span>${esc(p[1])} · ${esc(p[2])}</span></div>`).join('');
+$('#ventList').innerHTML=VENT.map(v=>`<div class="card"><span class="tag">${esc(v[2])}</span><h3>${esc(v[0])}</h3><p>${esc(v[1])}</p></div>`).join('');
+const drawAerial=svg=>{const R=['JESUS ONLY','IS OUR','MESSAGE'];let t='';let i=0;
+ R.forEach((row,r)=>{const n=row.length,w=26,g=5;let x=300-(n*(w+g)-g)/2;for(const ch of row){if(ch!==' '){const red=r===0&&i<5;t+=`<g class="tiles"><rect style="--i:${i}" x="${x}" y="${150+r*33}" width="${w}" height="${w}" rx="2" fill="#0b4f8f" stroke="#08386a"/><text x="${x+w/2}" y="${150+r*33+19}" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="17" fill="${red?'#e0452b':'#fff'}">${ch}</text></g>`;i++;}x+=w+g;}});
+ const pitch=(x,y,c)=>`<rect x="${x}" y="${y}" width="40" height="26" rx="2" fill="${c}" stroke="#fff" stroke-width="1.2"/><line x1="${x+20}" y1="${y}" x2="${x+20}" y2="${y+26}" stroke="#fff" stroke-width="1"/>`;
+ svg.insertAdjacentHTML('beforeend',`<defs><linearGradient id="lk${svg.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb4e6"/><stop offset="1" stop-color="#2f7fc1"/></linearGradient></defs>
+ <rect width="600" height="440" fill="#86ad5c"/><rect x="0" y="0" width="600" height="46" fill="#9cbf72"/><rect x="40" y="18" width="520" height="14" rx="2" fill="#3d4146"/>${Array.from({length:12},(_,k)=>`<rect x="${70+k*40}" y="24" width="18" height="2" fill="#fff"/>`).join('')}
+ <circle cx="300" cy="200" r="132" fill="none" stroke="#d9d1bf" stroke-width="12"/><rect x="170" y="140" width="260" height="110" rx="6" fill="#e6dfcf"/>
+ <rect x="250" y="100" width="100" height="32" rx="4" fill="#f4f1ea"/><rect x="250" y="100" width="100" height="14" rx="4" fill="#0b4f8f"/>
+ <rect x="294" y="250" width="12" height="190" fill="#d9d1bf"/><rect x="0" y="398" width="600" height="14" fill="#d9d1bf"/><rect x="0" y="420" width="600" height="6" fill="#7d7468"/>
+ <ellipse cx="520" cy="230" rx="56" ry="84" fill="#d9cfa4"/><ellipse cx="520" cy="230" rx="50" ry="78" fill="url(#lk${svg.id})"/><rect x="455" y="228" width="22" height="4" fill="#8b6a4a"/>
+ ${pitch(352,262,'#3f8f3a')}${pitch(118,300,'#2f6fa8')}${pitch(500,345,'#3f8f3a')}${pitch(70,360,'#3f8f3a')}<rect x="420" y="70" width="40" height="26" rx="2" fill="#e6dfcf"/><rect x="426" y="75" width="22" height="12" fill="#3fa9df"/>
+ ${Array.from({length:7},(_,r)=>Array.from({length:3},(_,c)=>`<rect x="${18+c*16}" y="${70+r*40}" width="11" height="11" fill="#b5523f"/>`).join('')).join('')}
+ <rect x="178" y="362" width="80" height="26" rx="3" fill="#cbc6b8"/>${Array.from({length:4},(_,k)=>`<rect x="${184+k*18}" y="368" width="12" height="6" fill="#f2c230"/>`).join('')}
+ ${Array.from({length:26},(_,k)=>{const a=k*2.4,rr=150+(k%5)*9;return `<circle cx="${(300+Math.cos(a)*rr).toFixed(1)}" cy="${(205+Math.sin(a)*rr*.95).toFixed(1)}" r="${5+(k%3)*2}" fill="#4f7d3a"/>`;}).join('')}
+ ${t}`);};
+drawAerial($('#aerial'));drawAerial($('#aerial2'));
+const PAGES=['home','about','founder','pillars','community','join','give','ventures','impact','contact','privacy'];
+function show(){const h=location.hash.slice(1);const p=PAGES.includes(h)?h:'home';document.querySelectorAll('[data-page]').forEach(s=>s.classList.toggle('on',s.dataset.page===p));
+ document.querySelectorAll('.links a').forEach(a=>{if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
+window.addEventListener('hashchange',show);
+setPath('youth');render('giveBox');render('ventBox');render('contactBox');show();
+}
+</script>
+</body>
+</html>
